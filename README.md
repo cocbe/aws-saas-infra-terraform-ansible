@@ -8,7 +8,7 @@ Automated deployment of a two-tier Python Flask application on AWS using **Terra
   <tr>
     <td align="center" width="700" height="300">
       <br><br><br>
-      <em>![VPC Architecture](images/vpc-architecture.png)</em>
+      <em>![VPC Architecture](/images/vpc-architecture.png)</em>
       <br>
       <sub>Note: Diagram does not include route tables or security groups (documented below).</sub>
       <br><br><br>
