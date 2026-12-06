@@ -1,0 +1,19 @@
+
+[Unit]
+Description=Database Python Application
+After=network.target
+
+[Service]
+Type=simple
+User=ubuntu
+WorkingDirectory=/opt/myapp
+
+Environment="APP_NAME={{ inventory_hostname }}"
+
+ExecStart=/opt/myapp/venv/bin/python /opt/myapp/database.py
+
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target
